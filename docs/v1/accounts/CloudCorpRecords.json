@@ -1,13 +1,7 @@
 {
   "login": "CloudCorpRecords",
-  "active_claims": [
-    {
-      "repo": "convex/convex-js",
-      "issue": 194,
-      "state": "linked"
-    }
-  ],
+  "active_claims": [],
   "queued_claims": [],
-  "total_active": 1,
+  "total_active": 0,
   "over_cap": false
 }
