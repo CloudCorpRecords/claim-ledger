@@ -1,9 +1,17 @@
 {
   "repo": "convex/convex-js",
-  "generated_at": "2026-12-04T17:56:12.674Z",
+  "generated_at": "2026-12-05T00:24:33.244Z",
   "honored": false,
   "policy_invalid": false,
-  "active_claim_count": 0,
+  "active_claim_count": 1,
   "queued_claim_count": 0,
-  "active_claims": []
+  "active_claims": [
+    {
+      "issue": 196,
+      "issue_url": "https://github.com/convex/convex-js/issues/196",
+      "claimant": "CloudCorpRecords",
+      "state": "linked",
+      "queue": []
+    }
+  ]
 }
