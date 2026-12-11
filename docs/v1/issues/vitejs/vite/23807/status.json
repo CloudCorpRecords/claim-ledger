@@ -1,12 +1,12 @@
 {
   "issue": "https://github.com/vitejs/vite/issues/23807",
   "verdict": "TAKEN",
-  "reason": "Protocol claim linked: @CloudCorpRecords holds this issue until 2026-10-24; open competing PRs: #23900.",
+  "reason": "Protocol claim linked: @CloudCorpRecords holds this issue until 2026-11-14; open competing PRs: #23900.",
   "claim": {
     "state": "linked",
     "claimant": "CloudCorpRecords",
     "claimed_at": "2026-10-17T14:57:59.000Z",
-    "expires_at": "2026-10-24T14:57:59.000Z",
+    "expires_at": "2026-11-14T14:57:59.000Z",
     "queue": []
   },
   "protocol_note": "A protocol claim is linked to a pull request; review is in the maintainer's hands.",
@@ -42,7 +42,7 @@
     "honored": false,
     "lease_days": 7
   },
-  "checked_at": "2026-11-16T20:59:04.638Z",
+  "checked_at": "2026-12-11T20:34:21.727Z",
   "stale_after_seconds": 21600,
   "issue_title": "Build fails with EISDIR when a `<link>` href is only a query string",
   "_ledger_note": "Ledger Phase 2: competing_prs come from the issue timeline only and gates are not indexed (empty). For the live check verdict with gates, use greenlight check on the issue."

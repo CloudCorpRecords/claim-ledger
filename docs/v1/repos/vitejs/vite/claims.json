@@ -1,9 +1,17 @@
 {
   "repo": "vitejs/vite",
-  "generated_at": "2026-12-11T04:04:50.010Z",
+  "generated_at": "2026-12-11T20:38:56.947Z",
   "honored": false,
   "policy_invalid": false,
-  "active_claim_count": 0,
+  "active_claim_count": 1,
   "queued_claim_count": 0,
-  "active_claims": []
+  "active_claims": [
+    {
+      "issue": 23807,
+      "issue_url": "https://github.com/vitejs/vite/issues/23807",
+      "claimant": "CloudCorpRecords",
+      "state": "linked",
+      "queue": []
+    }
+  ]
 }

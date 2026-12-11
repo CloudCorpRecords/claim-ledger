@@ -2,7 +2,7 @@
   "v": 1,
   "repo": "vitejs/vite",
   "issue": 23807,
-  "generated_at": "2026-11-16T20:59:04.638Z",
+  "generated_at": "2026-12-11T20:34:21.727Z",
   "active": {
     "position": 1,
     "claimant": "CloudCorpRecords",
@@ -14,13 +14,18 @@
     "queueOk": null,
     "state": "linked",
     "activatedAt": "2026-10-17T14:57:59.000Z",
-    "expiresAt": "2026-10-24T14:57:59.000Z",
-    "lastHeartbeatAt": "2026-10-17T14:57:59.000Z",
+    "expiresAt": "2026-11-14T14:57:59.000Z",
+    "lastHeartbeatAt": "2026-12-11T17:37:02.000Z",
     "linkedPr": 23808,
     "history": [
       {
         "event": "claimed",
         "at": "2026-10-17T14:57:59.000Z",
+        "by": "CloudCorpRecords"
+      },
+      {
+        "event": "heartbeat",
+        "at": "2026-12-11T17:37:02.000Z",
         "by": "CloudCorpRecords"
       },
       {
@@ -43,13 +48,18 @@
       "queueOk": null,
       "state": "linked",
       "activatedAt": "2026-10-17T14:57:59.000Z",
-      "expiresAt": "2026-10-24T14:57:59.000Z",
-      "lastHeartbeatAt": "2026-10-17T14:57:59.000Z",
+      "expiresAt": "2026-11-14T14:57:59.000Z",
+      "lastHeartbeatAt": "2026-12-11T17:37:02.000Z",
       "linkedPr": 23808,
       "history": [
         {
           "event": "claimed",
           "at": "2026-10-17T14:57:59.000Z",
+          "by": "CloudCorpRecords"
+        },
+        {
+          "event": "heartbeat",
+          "at": "2026-12-11T17:37:02.000Z",
           "by": "CloudCorpRecords"
         },
         {
