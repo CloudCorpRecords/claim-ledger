@@ -22,7 +22,7 @@
     "honored": false,
     "lease_days": 7
   },
-  "checked_at": "2026-12-17T19:10:31.445Z",
+  "checked_at": "2026-12-17T22:46:44.098Z",
   "stale_after_seconds": 21600,
   "issue_title": "setAuth during reauthentication after an AuthError leaves the WebSocket stopped permanently",
   "_ledger_note": "Ledger Phase 2: competing_prs come from the issue timeline only and gates are not indexed (empty). For the live check verdict with gates, use greenlight check on the issue."
