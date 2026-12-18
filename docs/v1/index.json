@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:07:01.389Z",
+  "generated_at": "2026-12-18T22:44:06.560Z",
   "indexer": "claim-ledger/0.1.0",
   "engine": "@reneturcios/greenlight@0.4.0",
   "freshness_target": "15 minutes for opted-in repos (Phase 2); current schedule: every 15 minutes",
@@ -11,11 +11,11 @@
     "note": "Comments are fetched for every issue with comments > 0 (the comment body is the claim). Reactions are fetched only for comments carrying the claim marker. Timeline is fetched only for issues with protocol activity."
   },
   "totals": {
-    "repos_scanned": 34,
-    "issues_scanned": 1654,
-    "active_claims": 1,
+    "repos_scanned": 48,
+    "issues_scanned": 2132,
+    "active_claims": 3,
     "queued_claims": 0,
-    "issues_with_protocol_activity": 1,
+    "issues_with_protocol_activity": 4,
     "over_cap_accounts": [],
     "accounts_indexed": 1
   },
@@ -38,7 +38,7 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 32,
+      "issues_scanned": 31,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
@@ -69,6 +69,174 @@
       "api_calls": 31
     },
     {
+      "owner": "marimo-team",
+      "repo": "marimo",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 64,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 45
+    },
+    {
+      "owner": "actualbudget",
+      "repo": "actual",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 45,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 44
+    },
+    {
+      "owner": "mealie-recipes",
+      "repo": "mealie",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 30,
+      "issues_with_protocol": 1,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 23
+    },
+    {
+      "owner": "ghostfolio",
+      "repo": "ghostfolio",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 16,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 15
+    },
+    {
+      "owner": "e2b-dev",
+      "repo": "E2B",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 23,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 26
+    },
+    {
+      "owner": "ComposioHQ",
+      "repo": "composio",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 71,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 59
+    },
+    {
+      "owner": "convex",
+      "repo": "convex-js",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 12,
+      "issues_with_protocol": 2,
+      "active_claims": 2,
+      "queued_claims": 0,
+      "api_calls": 18
+    },
+    {
+      "owner": "resend",
+      "repo": "resend-node",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 6,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 2
+    },
+    {
+      "owner": "langfuse",
+      "repo": "langfuse",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 68,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 24
+    },
+    {
+      "owner": "payloadcms",
+      "repo": "payload",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 38,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 25
+    },
+    {
+      "owner": "usebruno",
+      "repo": "bruno",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 71,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 62
+    },
+    {
+      "owner": "dubinc",
+      "repo": "dub",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 10,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 12
+    },
+    {
+      "owner": "formbricks",
+      "repo": "formbricks",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 21,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 24
+    },
+    {
+      "owner": "activepieces",
+      "repo": "activepieces",
+      "note": "friction-index seed",
+      "honored": false,
+      "policy_invalid": false,
+      "issues_scanned": 41,
+      "issues_with_protocol": 0,
+      "active_claims": 0,
+      "queued_claims": 0,
+      "api_calls": 44
+    },
+    {
       "owner": "modelcontextprotocol",
       "repo": "inspector",
       "note": "friction-index seed",
@@ -78,7 +246,7 @@
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 20
+      "api_calls": 21
     },
     {
       "owner": "modelcontextprotocol",
@@ -102,7 +270,7 @@
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 47
+      "api_calls": 48
     },
     {
       "owner": "PostHog",
@@ -134,11 +302,11 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 57,
+      "issues_scanned": 50,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 59
+      "api_calls": 52
     },
     {
       "owner": "mastra-ai",
@@ -158,11 +326,11 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 89,
+      "issues_scanned": 87,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 38
+      "api_calls": 35
     },
     {
       "owner": "shadcn-labs",
@@ -198,7 +366,7 @@
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 41
+      "api_calls": 42
     },
     {
       "owner": "vercel",
@@ -206,11 +374,11 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 20,
+      "issues_scanned": 19,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 18
+      "api_calls": 17
     },
     {
       "owner": "vitejs",
@@ -278,11 +446,11 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 177,
+      "issues_scanned": 151,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 115
+      "api_calls": 89
     },
     {
       "owner": "facebook",
@@ -290,7 +458,7 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 37,
+      "issues_scanned": 38,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
@@ -338,11 +506,11 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 63,
+      "issues_scanned": 60,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
-      "api_calls": 62
+      "api_calls": 61
     },
     {
       "owner": "triggerdotdev",
@@ -350,7 +518,7 @@
       "note": "friction-index seed",
       "honored": false,
       "policy_invalid": false,
-      "issues_scanned": 40,
+      "issues_scanned": 41,
       "issues_with_protocol": 0,
       "active_claims": 0,
       "queued_claims": 0,
@@ -429,63 +597,6 @@
       "api_calls": 2
     }
   ],
-  "errors": [
-    {
-      "repo": "marimo-team/marimo",
-      "error": "GET https://api.github.com/repos/marimo-team/marimo/issues/11891/comments?per_page=100 -> 503"
-    },
-    {
-      "repo": "actualbudget/actual",
-      "error": "GET https://api.github.com/repos/actualbudget/actual/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "mealie-recipes/mealie",
-      "error": "GET https://api.github.com/repos/mealie-recipes/mealie/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "ghostfolio/ghostfolio",
-      "error": "GET https://api.github.com/repos/ghostfolio/ghostfolio/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "e2b-dev/E2B",
-      "error": "GET https://api.github.com/repos/e2b-dev/E2B/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "ComposioHQ/composio",
-      "error": "GET https://api.github.com/repos/ComposioHQ/composio/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "convex/convex-js",
-      "error": "GET https://api.github.com/repos/convex/convex-js/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "resend/resend-node",
-      "error": "GET https://api.github.com/repos/resend/resend-node/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "langfuse/langfuse",
-      "error": "GET https://api.github.com/repos/langfuse/langfuse/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "payloadcms/payload",
-      "error": "GET https://api.github.com/repos/payloadcms/payload/issues?state=open&sort=updated&direction=desc&per_page=100&page=2 -> 503"
-    },
-    {
-      "repo": "usebruno/bruno",
-      "error": "GET https://api.github.com/repos/usebruno/bruno/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "dubinc/dub",
-      "error": "GET https://api.github.com/repos/dubinc/dub/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "formbricks/formbricks",
-      "error": "GET https://api.github.com/repos/formbricks/formbricks/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    },
-    {
-      "repo": "activepieces/activepieces",
-      "error": "GET https://api.github.com/repos/activepieces/activepieces/issues?state=open&sort=updated&direction=desc&per_page=100&page=1 -> 503"
-    }
-  ],
-  "api_calls": 1425
+  "errors": [],
+  "api_calls": 1782
 }
