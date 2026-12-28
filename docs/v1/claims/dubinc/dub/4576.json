@@ -2,7 +2,7 @@
   "v": 1,
   "repo": "dubinc/dub",
   "issue": 4576,
-  "generated_at": "2026-11-16T20:59:04.638Z",
+  "generated_at": "2026-12-28T21:08:37.921Z",
   "active": null,
   "queue": [],
   "claims": [
@@ -17,8 +17,8 @@
       "queueOk": null,
       "state": "expired",
       "activatedAt": "2026-10-17T19:13:23.000Z",
-      "expiresAt": "2026-10-24T19:13:23.000Z",
-      "lastHeartbeatAt": "2026-10-17T19:13:23.000Z",
+      "expiresAt": "2026-11-14T19:13:23.000Z",
+      "lastHeartbeatAt": "2026-12-28T17:09:40.000Z",
       "linkedPr": null,
       "history": [
         {
@@ -27,8 +27,13 @@
           "by": "CloudCorpRecords"
         },
         {
+          "event": "heartbeat",
+          "at": "2026-12-28T17:09:40.000Z",
+          "by": "CloudCorpRecords"
+        },
+        {
           "event": "expired",
-          "at": "2026-10-24T19:13:23.000Z",
+          "at": "2026-11-14T19:13:23.000Z",
           "by": "protocol"
         }
       ]
